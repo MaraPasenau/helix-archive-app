@@ -1,0 +1,14 @@
+{
+  "name": "helix-gallery",
+  "version": "1.0.0",
+  "description": "A 3D helix gallery web app: cards spiral around an axis, scroll to travel, click to open.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx -y serve -l 5173 .",
+    "test": "node test/screenshot.mjs"
+  },
+  "devDependencies": {
+    "three": "0.170.0"
+  }
+}
